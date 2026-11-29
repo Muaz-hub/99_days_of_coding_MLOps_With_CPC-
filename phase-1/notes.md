@@ -58,3 +58,7 @@ in day 18 I have done the EDA for a sonar sensor dataset and found no null value
 
 
 in day 19 I have done the EDA for a marketing dataset and found no null values , 184 duplicate values and outliers have detected for the features i.e. 'MntTotal','MntSweetProducts','MntFishProducts','MntMeatProducts','MntFruits','MntWines','Teenhome','Kidhome' etc. All the outliers detected from the Kernel Density Estimator graph and found them Right Skewed . At last I can say that the most correlated features with the target column-'AcceptedCmpOverall' are 'MntWines','AcceptedCmp1','AcceptedCmp4','AcceptedCmp5' .
+
+
+in day 20 I have done the EDA for a movies dataset and found null values and replaced the Null values with "unknown" for object type data and "mean" for int64 or float32 type data, No duplicate values and outliers have detected for the features i.e. 'vote_count' column right skewed for 'vote_average' left skewed for 'runtime' right skewed for 'id','budget','revenue' and 'popularity' columns are also right skewed. All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'revenue' are 'budget','vote_count','popularity' .
+
