@@ -64,3 +64,6 @@ in day 20 I have done the EDA for a movies dataset and found  null values and re
 
 
 in day 21 I have done the EDA for a student alchohol consumption dataset and found 0 null values, 0 duplicate values found and outliers have estimated for the features i.e. 'absences' ,'Dalc', 'Walc','failures','studytime','age' and 'traveltime' columns as right skewed in KDE plots  and for 'G1','G2','G3','Medu', 'Fedu', 'famrel' and 'freetime' as left skewed in the KDE plots. All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'Pstatus' are 'G1','G2','G3','Walc','freetime','famrel' and 'traveltime' .
+
+
+in day 22 I have done the EDA for a shopping_mall dataset and found 0 null values, 0 duplicate values found and outliers have estimated for the feature 'price' column as right skewed in KDE plot. All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'category' is  'price' .
