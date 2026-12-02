@@ -67,3 +67,7 @@ in day 21 I have done the EDA for a student alchohol consumption dataset and fou
 
 
 in day 22 I have done the EDA for a shopping_mall dataset and found 0 null values, 0 duplicate values found and outliers have estimated for the feature 'price' column as right skewed in KDE plot. All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'category' is  'price' .
+
+
+in day 23 I have done the EDA for a social media sentiment dataset and found 0 null values, 0 duplicate values found and outliers have estimated not for any features as the KDE plots are normal and no skewness detected . All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'sentiment_score' is 'likes' , 'post_id' and 'comments' .
+
