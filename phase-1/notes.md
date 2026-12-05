@@ -76,3 +76,6 @@ in day 24 I have done the EDA for a social media sentiment dataset and found 0 n
 
 
 in day 25 I have done the EDA for a space fire_archive_V1_96617 dataset and found null values for 'bright_ti4', 'scan', 'track', 'acq_date', 'acq_time', 'satellite', 'instrument', 'confidence', 'version', 'bright_ti5', 'frp', 'type' features and dropped the null rows as only 1 value of each features, 0 duplicate values found and outliers have estimated for 'lattitude', 'longitude', 'bright_ti4' features as left skewed and 'frp', 'type', 'scan', 'bright_ti5' features as right skewed data . All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'type' is 'frp' , 'acq_time' and 'longitude' .
+
+
+in day 26 I have done the EDA for a drug classification dataset and found 0 null values, 0 duplicate values found and outliers have estimated only for the 'Na_to_K' feature as the KDE plot shows a little bit of right skewed graph and the 'Age' column shows a normal KDE graph . All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'Drug' are 'Na_to_K' and 'Age' features .
