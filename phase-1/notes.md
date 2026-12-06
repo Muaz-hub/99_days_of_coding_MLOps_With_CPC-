@@ -79,3 +79,6 @@ in day 25 I have done the EDA for a space fire_archive_V1_96617 dataset and foun
 
 
 in day 26 I have done the EDA for a drug classification dataset and found 0 null values, 0 duplicate values found and outliers have estimated only for the 'Na_to_K' feature as the KDE plot shows a little bit of right skewed graph and the 'Age' column shows a normal KDE graph . All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'Drug' are 'Na_to_K' and 'Age' features .
+
+
+in day 27 I have done the EDA for a space fire_nrt_M6_96619 dataset and found no null values for all features, 0 duplicate values found and outliers have estimated for 'lattitude', 'longitude', 'confidence' features as left skewed and 'frp', 'acq_time', 'scan', 'bright_t31', 'track' and 'brightness' features as right skewed data . All the outliers detected from the Kernel Density Estimator graph. At last I can say that the most correlated features with the target column-'daynight' is 'acq_time', 'longitude','frp' and 'scan' .
