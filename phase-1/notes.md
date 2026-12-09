@@ -88,3 +88,6 @@ in day 28 I have done the EDA for a hotel booking dataset and found null values 
 
 
 in day 29 I have done the EDA for a space fire_nrt_V1_96617.csv dataset and found no null values for all features, 0 duplicate values found and outliers have estimated for 'longitude', 'bright_ti5', 'bright_ti4' features as left skewed and 'frp', 'scan','track' features as right skewed data . All the outliers detected from the Kernel Density Estimator graph and the 'lattitude' and 'acq_time' features graph is normal graph . At last I can say that the most correlated features with the target column-'daynight' is 'acq_time', 'longitude' and 'scan' .
+
+
+in day 30 I have done the EDA for a mushroom classification dataset and found no null values for all features, 0 duplicate values found and a problem found in order to find outliers using KDE plot . The problem is that all the features of the dataset is object type data . So, figures showed errors as they are not numeric values . At last I can say that for the problem the correlation matrix can not have clear graphs. It must have to solve in the upcoming days .
