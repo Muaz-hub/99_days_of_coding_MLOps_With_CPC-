@@ -94,3 +94,6 @@ in day 30 I have done the EDA for a mushroom classification dataset and found no
 
 
 in day 31 I have done the EDA for a tweeter cyberbullying classification dataset and found no null values for all features, 36 duplicate values found all the duplicated values are not same  and a problem found in order to find outliers using KDE plot . The problem is that all the features of the dataset is object type data . Here the one feature exists named 'tweet_text' . So, figure showed error as it is not numeric values . At last I can say that for the problem the correlation matrix can not have clear graphs. It must have to solve in the upcoming days . And another problem is that we previously identified the correlations with the target by implementing the LabelEncoder in the whole dataset . Which is not a good move despite before spliting the dataset into two sections called train and test . For this the chances of overfitting can be occured . We must avoid this .
+
+
+in day 32 I have reused the 27th days' dataset and implemented Encodings such as OrdinalEncoding for Ordinal categories and OneHotEncoder for nominal categories and LabelEncoder for the target encoding before applying Scaling. I have implemented three Scaling methods such as StandardScaler, MinMaxScaler and Normalizer . Found that all the first rows values are same for all Sacaler methods .
