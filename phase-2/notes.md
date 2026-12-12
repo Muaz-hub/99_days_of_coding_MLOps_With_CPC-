@@ -1,2 +1,5 @@
 
 in day 32 I have reused the 27th days' dataset and implemented Encodings such as OrdinalEncoding for Ordinal categories and OneHotEncoder for nominal categories and LabelEncoder for the target encoding before applying Scaling. I have implemented three Scaling methods such as StandardScaler, MinMaxScaler and Normalizer . Found that all the first rows values are same for all Sacaler methods .
+
+
+in day 33 I have reused the 27th days' dataset and implemented Encodings such as OrdinalEncoding for Ordinal categories and OneHotEncoder for nominal categories and LabelEncoder for the target encoding before applying Scaling. I have implemented three Scaling methods such as StandardScaler, MinMaxScaler and Normalizer . Found that all the first rows values are same for all Sacaler methods . Atlast I have implemented my first model which is SVM (Support Vector Machine classification) and used the ScikitLearn to implement the model through Support Vector Classifier (SVM Classifier) and also showed the classification report . Here I have ran the Standard Scaled data into the model .
